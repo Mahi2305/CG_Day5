@@ -1,0 +1,4 @@
+C:\Users\91639\Desktop\CG-Assessments\M1Practice3\obj\Debug\net10.0\M1Practice3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\91639\Desktop\CG-Assessments\M1Practice3\obj\Debug\net10.0\M1Practice3.AssemblyInfoInputs.cache
+C:\Users\91639\Desktop\CG-Assessments\M1Practice3\obj\Debug\net10.0\M1Practice3.AssemblyInfo.cs
+C:\Users\91639\Desktop\CG-Assessments\M1Practice3\obj\Debug\net10.0\M1Practice3.csproj.CoreCompileInputs.cache
